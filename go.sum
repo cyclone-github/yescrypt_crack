@@ -1,2 +1,2 @@
-github.com/tarantool/go-gostcrypto v0.1.0 h1:sGjZil1nfXzxvBU4TOIZErTXcvCuCLH/pZnwfXr9uaY=
-github.com/tarantool/go-gostcrypto v0.1.0/go.mod h1:oieRliQHLNWjZ5qrpIamIFNHJ3j7dEvU4evBr6HeEFc=
+github.com/tarantool/go-gostcrypto v0.2.0 h1:MoKOJsTGQOBCyzz174/1V8UGuSOT5JOkyWYiDz5ZeRg=
+github.com/tarantool/go-gostcrypto v0.2.0/go.mod h1:oieRliQHLNWjZ5qrpIamIFNHJ3j7dEvU4evBr6HeEFc=
